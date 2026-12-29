@@ -1,0 +1,16 @@
+packages/coding-agent/src/ui/overlays/panels/usage-dashboard.tsx
+  h_5a0a1d6be5b4d2 118-124,243-247,254,270,277,290
+packages/coding-agent/test/ui/overlays/panels/usage-dashboard.test.tsx
+  h_5a0a1d6be5b4d2 9,100-172
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "72478740795f0d92a735ba46efe22d807e596b17",
+  "prompts": {},
+  "humans": {
+    "h_5a0a1d6be5b4d2": {
+      "author": "sjha2048 <sjha200000@gmail.com>"
+    }
+  }
+}
