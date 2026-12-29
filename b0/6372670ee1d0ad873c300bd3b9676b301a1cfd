@@ -1,0 +1,14 @@
+packages/coding-agent/src/ui/overlays/panels/usage-dashboard.tsx
+  h_5a0a1d6be5b4d2 114-118,122-123,243-244
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b06372670ee1d0ad873c300bd3b9676b301a1cfd",
+  "prompts": {},
+  "humans": {
+    "h_5a0a1d6be5b4d2": {
+      "author": "sjha2048 <sjha200000@gmail.com>"
+    }
+  }
+}
